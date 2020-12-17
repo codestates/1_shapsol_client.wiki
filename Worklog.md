@@ -4,7 +4,7 @@
 <summary>이계진</summary>
 
 * Position : Back-End<br />
-* Stack : NODE js, EXPRESS, MYSql<br />
+* Stack : NODE js, MYSql<br />
 * Contributions
    - 프로젝트 전체적인 흐름 및 태스크 관리
 </details>
@@ -12,7 +12,7 @@
 <summary>강우준</summary>
 
 - Position : Front-End <br />
-- Stack : HTML, CSS Javascript, React<br />
+- Stack : HTML, CSS Javascript, React, React-Hooks<br />
 - Contributions
 
 </details>
@@ -20,7 +20,7 @@
 <summary>이상걸</summary>
 
 - Position : Back-End<br />
-- Stack : NODE js, EXPRESS, MYSql<br />
+- Stack : NODE js, MYSql<br />
 - Contributions
 
 </details>
@@ -28,9 +28,8 @@
 <summary>최희정</summary>
 
 - Position : Front-End<br />
-- Stack : HTML, CSS Javascript, React<br />
+- Stack : HTML, CSS Javascript, React, React-Hooks<br />
 - Contributions
-
 </details>
 
 
