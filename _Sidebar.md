@@ -9,7 +9,6 @@
   - [Wireframe](https://github.com/codestates/im23final1_client/wiki/WIreframe)
   - [FlowChart](https://github.com/codestates/im23final1_client/wiki/FlowChart)
   - [DB shema](https://github.com/codestates/im23final1_client/wiki/DB-shema)
-  - [Component](https://github.com/codestates/im23final1_client/wiki/Component)
   - [API](https://github.com/codestates/im23final1_client/wiki/API)
   - [UI design](https://github.com/codestates/im23final1_client/wiki/UI-design)
   - [Final App View](https://github.com/pinroad/codestates/im23final1_client/Final-App-View)
