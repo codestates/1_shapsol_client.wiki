@@ -6,7 +6,6 @@
 
 **기획**
   - [Requirements](https://github.com/codestates/1_shapsol_client//wiki/Requirements)
-  - [Wireframe](https://github.com/codestates/1_shapsol_client/wiki/WIreframe)
   - [FlowChart](https://github.com/codestates/1_shapsol_client/wiki/FlowChart)
   - [DB shema](https://github.com/codestates/1_shapsol_client/wiki/DB-shema)
   - [API](https://github.com/codestates/1_shapsol_client/wiki/API)
