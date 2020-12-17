@@ -12,7 +12,7 @@
 <summary>강우준</summary>
 
 - Position : Front-End <br />
-- Stack : HTML, CSS Javascript, React, React-Hooks<br />
+- Stack : HTML, CSS, Javascript, React, React-Hooks, tailwind CSS<br />
 - Contributions
 
 </details>
@@ -28,7 +28,7 @@
 <summary>최희정</summary>
 
 - Position : Front-End<br />
-- Stack : HTML, CSS Javascript, React, React-Hooks<br />
+- Stack : HTML, CSS Javascript, React, React-Hooks, tailwind CSS<br />
 - Contributions
 </details>
 
