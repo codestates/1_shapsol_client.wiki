@@ -1,7 +1,4 @@
 # Team Rules
-[모각코]
-- [미팅룸 링크](https://meet.google.com/cfq-tvbj-pst)
-
 ## branch 이름 형식
 
 #을 쓰면 branch 삭제/수정이 안 됩니다. 사용x
