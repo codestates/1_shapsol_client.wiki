@@ -18,8 +18,8 @@ $ git checkout -b "feat11/edit"
 
 ## PR 형식 - upsteam 에 보내는 거
 
-- [Server] / (feature) #번호 : 기능 / 작성자 ex) [Server] / (feature) #1 : EC2 셋업 / 박미진
-- [Client] / (feature) #번호 : 기능 / 작성자 ex) [Client] / (feature) #1 : S3 셋업 / 정현택
+- [Server] / (feature) #번호 : 기능 / 작성자 ex) [Server] / (feature) #1 : EC2 셋업 / 이계진
+- [Client] / (feature) #번호 : 기능 / 작성자 ex) [Client] / (feature) #1 : S3 셋업 / 강우준
 
 ## Commit message 형식 - :zap:gitmoji:fire:
 
