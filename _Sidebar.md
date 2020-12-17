@@ -11,6 +11,6 @@
   - [DB shema](https://github.com/codestates/im23final1_client/wiki/DB-shema)
   - [API](https://github.com/codestates/im23final1_client/wiki/API)
   - [UI design](https://github.com/codestates/im23final1_client/wiki/UI-design)
-  - [Final App View](https://github.com/pinroad/codestates/im23final1_client/Final-App-View)
+  - [Final App View](https://github.com/codestates/1_shapsol_client/wiki/Final-App-View)
 
 [**기술 레퍼런스**](https://github.com/codestates/im23final1_client/wiki/References)
