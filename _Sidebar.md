@@ -7,9 +7,6 @@
 **기획**
   - [Requirements](https://github.com/codestates/1_shapsol_client//wiki/Requirements)
   - [FlowChart](https://github.com/codestates/1_shapsol_client/wiki/FlowChart)
-  - [DB shema](https://github.com/codestates/1_shapsol_client/wiki/DB-shema)
-  - [API](https://github.com/codestates/1_shapsol_client/wiki/API)
-  - [UI design](https://github.com/codestates/1_shapsol_client/wiki/UI-design)
   - [Final App View](https://github.com/codestates/1_shapsol_client/wiki/Final-App-View)
 
 [**기술 레퍼런스**](https://github.com/codestates/1_shapsol_client/wiki/References)
