@@ -12,7 +12,7 @@
 <summary>강우준</summary>
 
 - Position : Front-End <br />
-- Stack : HTML, CSS, Javascript, React, React-Hooks, tailwind CSS<br />
+- Stack : Javascript, React, React-Hooks, tailwind CSS, Axios<br />
 - Contributions
 
 </details>
@@ -28,7 +28,7 @@
 <summary>최희정</summary>
 
 - Position : Front-End<br />
-- Stack : HTML, CSS Javascript, React, React-Hooks, tailwind CSS<br />
+- Stack : Javascript, React, React-Hooks, tailwind CSS, Axios<br />
 - Contributions
   - 로그인 페이지
     - JWT 토큰 인증을 통한 로그인 구현
