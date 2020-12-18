@@ -37,9 +37,8 @@
 <details>
 <summary><b>체크리스트 페이지</b></summary>
 <br>
-<b>🌟 체크리스트 등록 <br>
+<b>🌟 체크리스트 등록 모달 활성화 : 슬라이더 및 시간 등록  <br>
 <b>🌟 체크리스트 개별 내용 확인(모달) <br>
-<b>🌟 체크리스트 활성화 + 필수 촬영- 슬라이더 및 시간 등록 <br>
 </details>
 <details>
 <summary><b>업무일지 페이지</b></summary>
