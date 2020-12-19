@@ -3,11 +3,14 @@
 <details>
 <summary><b>로그인~로그아웃</b></summary>
 <br>
+<img src="https://user-images.githubusercontent.com/66121666/102681014-20587280-4201-11eb-97a5-ddb83ab5740f.gif" width="960" height="475"/><br> <br>
+<br>
 </details>
 <details>
 <summary><b>사업장리스트 페이지</b></summary>
 <br>
 <b>🌟 사업장 추가<br>
+<img src="https://user-images.githubusercontent.com/66121666/102681012-1c2c5500-4201-11eb-9f16-1e0efaf67b5e.gif" width="960" height="475"/><br> <br>
 </details>
 <details>
 <summary><b>관리사업장 페이지</b></summary>
