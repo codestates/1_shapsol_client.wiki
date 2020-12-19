@@ -38,8 +38,14 @@
 <details>
 <summary><b>체크리스트 페이지</b></summary>
 <br>
-<b>🌟 체크리스트 등록 모달 활성화 : 슬라이더 및 시간 등록  <br>
-<b>🌟 체크리스트 개별 내용 확인(모달) <br>
+<b>🌟 체크리스트 개별 내용 확인(모달)  <br>
+<img src="https://user-images.githubusercontent.com/44981120/102681242-5139a700-4203-11eb-9d48-80428ba3872d.gif" width="960" height="475"/>
+<b>🌟 체크리스트 등록 모달 활성화 : 텍스트 입력 및 이미지 슬라이더  <br>
+<img src="https://user-images.githubusercontent.com/44981120/102681253-70383900-4203-11eb-887c-fd5571b1ab5f.gif" width="960" height="475"/>
+<b>🌟 체크리스트 등록 모달 활성화 : 체크예정시간 및 목록추가   <br>
+<img src="https://user-images.githubusercontent.com/44981120/102681273-98c03300-4203-11eb-9270-0460cef420a3.gif" width="960" height="475"/>
+<b>🌟 체크리스트 등록 모달 활성화 : 사진첨부 및 등록확인  <br>
+<img src="https://user-images.githubusercontent.com/44981120/102681298-b2617a80-4203-11eb-8225-2c25791b19b6.gif" width="960" height="475"/>
 </details>
 <details>
 <summary><b>업무일지 페이지</b></summary>
