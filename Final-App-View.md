@@ -19,8 +19,9 @@
 <img src="https://user-images.githubusercontent.com/66121666/102493567-b8961080-40b6-11eb-9a1f-e8ccb1b79ed9.gif" width="960" height="475"/><br> <br>
 <b>🌟 사이드바 서브메뉴 <br>
 <img src="https://user-images.githubusercontent.com/66121666/102493577-b9c73d80-40b6-11eb-93b2-8fc75812f9eb.gif" width="960" height="475"/><br> <br>
-<b>🌟 월별 현황(+달력)<br>
-<b>🌟 일별 현황<br>
+<b>🌟 월별/일별 현황(+달력)<br>
+<img src="https://user-images.githubusercontent.com/44981120/102680423-5692f380-41fb-11eb-8074-0f05c02c4288.gif" width="960" height="475"/>
+
 </details>
 <details>
 <summary><b>직원초대 페이지</b></summary>
