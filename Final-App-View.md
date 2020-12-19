@@ -3,7 +3,7 @@
 <details>
 <summary><b>로그인~로그아웃</b></summary>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/102681014-20587280-4201-11eb-97a5-ddb83ab5740f.gif" width="960" height="475"/><br> <br>
+<img src="https://user-images.githubusercontent.com/66121666/102681014-20587280-4201-11eb-97a5-ddb83ab5740f.gif" width="960" height="475"/><br>
 <br>
 </details>
 <details>
