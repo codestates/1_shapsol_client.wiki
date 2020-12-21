@@ -40,7 +40,7 @@ $ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완�
 
 ### 파일 & 생성자 이름 - Pascal-case
 - ClientSide
-ex) Home.js / MovieList.js
+ex) Login.js / SelectList.js
 
 ### node & npm 버전 통일
 - Node v 12.18.3
